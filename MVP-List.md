@@ -1,6 +1,6 @@
 # **MVP List**
 
-Tokenbase, a Coinbase clone, is an online exchange, allowing users to track, discover, and simulate trading of leading crypto assets, all in one user-friendly environment.
+Defibase, a Coinbase clone, is an online exchange, allowing users to track, discover, and simulate trading of leading crypto assets in the decentralized finance space, all in one user-friendly environment.
 
 
 ## Hosting on Heroku (04/06/2021)
