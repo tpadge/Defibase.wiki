@@ -1,1 +1,1 @@
-Welcome to the CoinbaseClone wiki!
+Welcome to the Defibase wiki!
