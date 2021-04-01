@@ -1,20 +1,20 @@
 * `/`
-> *  `Splash`
+  *  `Splash`
 * `/signin`
-> * `SessionForm`
+  * `SessionForm`
 * `/signup`
-> * `SessionForm`
+  * `SessionForm`
 * `/dashboard`
-> * `DashboardComponent`
-> * `CoinIndex`
-> * `WatchComponent`
+  * `DashboardComponent`
+  * `CoinIndex`
+  * `WatchComponent`
 * `/coins`
-> * `CoinIndex`
->  * `CoinIndexItem`
+  * `CoinIndex`
+    * `CoinIndexItem`
 * `/coins/:coinId`
-> * `CoinShow`
+  * `CoinShow`
 * `/trade`
-> * `TradingForm`
+  * `TradingForm`
 
 
 
