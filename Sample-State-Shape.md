@@ -5,6 +5,8 @@
       1559: {
         id: 1559,
         email: "kilativ@eth.org",
+        buying_power: 1559000000,
+        user_holdings: ["ETH", "UNI", "YFI"],
       }
     },
     coins: {
